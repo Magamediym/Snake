@@ -1,5 +1,8 @@
  🐍 Snake Game (Змейка на C++ и SFML)
-
+![Version](https://img.shields.io/badge/version-1.0-blue)
+![C++](https://img.shields.io/badge/C%2B%2B-17-orange)
+![SFML](https://img.shields.io/badge/SFML-2.6.1-green)
+![Platform](https://img.shields.io/badge/platform-Windows-lightgrey)
 Классическая игра «Змейка», написанная на современном C++ с использованием графической библиотеки SFML. Проект создан в рамках изучения геймдева и демонстрирует навыки работы с игровым циклом, состояниями (State Machine), обработкой событий и работой с файлами. Игра для души.
 
 ## 🎮 Как играть
